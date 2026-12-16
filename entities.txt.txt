@@ -1,40 +1,40 @@
-Сущности:
+Entities:
 
-Холодильник:
-    функции:
-     Охлаждение,
-     заморозка,
-     средство для хранения и сортировки пищи
-    Требования:
-     Размер
-     Герметичность
+Refrigerator:
+functions:
+Cooling,
+Freezing,
+A means of storing and sorting food
+Requirements:
+Size
+Airtightness
 |
 ^
-Розетка:
-   функции:
-       Питание холодильника
-   требования:
-       Бесперебойная подача электроэнергии
-	Побочные эффекты:
-	при отключения питания выключить холодильник
+Socket:
+functions:
+Powering the refrigerator
+requirements:
+Uninterrupted electricity supply
+Side effects:
+Turn off the refrigerator in case of a power outage
 
-Еда:
-    функции:
-     замораживаться
-     размораживаться в течении времени в случае отсутствия замораживания
-     быть добавленным или быть убранным
-    Требования:
-     Быть свежей
-     Помещаться в холодильник
-     Быть совместимыми с холодильником	
-	Побочные эффекты:
-	истечение срока годности      
+Food:
+functions:
+Being frozen
+Thawing over time in the absence of freezing
+Being added or removed
+Requirements:
+Be fresh
+Fit inside the refrigerator
+Be compatible with the refrigerator
+Side effects:
+Expiration of the shelf life
 
-Юзер:
-    функции:
-     выбрать пищу
-     забрать
-     добавить новою еду и проверять еду на срок годности
-    требования:
-        быть осведомленным
-        быть в рамках требований к получений
+User:
+functions:
+Choose food
+Take food out
+Add new food and check food for expiration dates
+requirements:
+Be informed
+Comply with the requirements for receiving
